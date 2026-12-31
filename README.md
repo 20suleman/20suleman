@@ -1,12 +1,12 @@
 
-<h1 align="center">Hi 👋, I'm Mohammed S Suleman</h1>
-<h3 align="center">I am a passionate frontend developer from India, dedicated to creating engaging and user-friendly web experiences</h3>
+<h1 align="center">Hi 👋, I'm Mohammed Shamoon Suleman</h1>
+<h3 align="center">I am a passionate fullstack developer from India, dedicated to creating engaging and user-friendly web experiences</h3>
 
 <img align="right" alt="Coding" width="400" src="https://tenor.com/view/code-encoding-typing-working-busy-gif-17808977](https://media1.tenor.com/m/GythNLlEJtYAAAAC/code-encoding.gif" >
 
 - 🌱  **Angular, JavaScript**
 
-- 💬 Ask me about **Angular , JavaScript , CSS3 , HTML5 , Bootstrap**
+- 💬 Ask me about **.net , C# ,Angular , JavaScript ,typescript, CSS3 , HTML5 , Bootstrap**
 
 - 📫 How to reach me **20sulemans@gmail.com**
 
